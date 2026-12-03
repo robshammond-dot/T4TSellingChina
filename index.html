@@ -207,6 +207,24 @@
     .month-strip .m, .route .stop, table.spec th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   }
 
+  /* Training videos (same as the quoting guides) */
+  .watch{display:inline-flex;align-items:center;gap:8px;margin:8px 0 6px;padding:8px 16px 8px 10px;border-radius:999px;background:var(--navy);color:#fff !important;text-decoration:none;font-family:'Nunito',sans-serif;font-weight:800;font-size:13px;box-shadow:0 2px 6px rgba(10,82,160,.2);}
+  .watch:hover{background:var(--navy-deep);}
+  .watch .play{width:22px;height:22px;border-radius:50%;background:var(--cyan);display:flex;align-items:center;justify-content:center;font-size:9px;padding-left:2px;}
+  .watch .len{font-family:'Space Mono',monospace;font-weight:400;font-size:10.5px;opacity:.85;}
+  .watch-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:4px;}
+  .videos{background:var(--paper);border:1px solid var(--border);border-radius:12px;box-shadow:0 1px 3px rgba(10,82,160,0.05), 0 8px 20px rgba(10,82,160,0.04);padding:20px 24px;margin-bottom:20px;scroll-margin-top:20px;}
+  .videos h3{font-family:'Nunito',sans-serif;font-weight:800;font-size:16px;color:var(--navy-deep);margin:0 0 4px;}
+  .videos .sub{color:var(--slate);font-size:12.5px;margin-bottom:14px;}
+  .vlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+  .vlist li{margin:0;}
+  .vlist a{display:flex;align-items:center;gap:10px;background:var(--slate-bg);border-radius:6px;padding:10px 12px;text-decoration:none;color:var(--ink);border:1px solid transparent;}
+  .vlist a:hover{border-color:var(--cyan);background:var(--cyan-soft);}
+  .vlist .vn{width:24px;height:24px;border-radius:6px;background:var(--navy);color:#fff;font-family:'Space Mono',monospace;font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;flex:0 0 24px;}
+  .vlist b{font-size:12.5px;display:block;line-height:1.35;}
+  .vlist .len{font-family:'Space Mono',monospace;font-size:10.5px;color:var(--slate);}
+  @media (max-width: 640px){ .vlist{grid-template-columns:1fr;} }
+  @media print{ .watch, .watch-row, .videos{display:none !important;} }
 </style>
 </head>
 <body>
@@ -233,7 +251,7 @@
 
 <div class="toc-wrap">
   <div class="toc-card">
-    <p class="toc-label">In this guide</p>
+    <p class="toc-label">In this guide &middot; <a href="#videos" style="color:var(--navy);text-decoration:none;">&#9654; Watch the training</a></p>
     <div class="toc-grid">
       <a href="#at-a-glance"><span class="n">01</span> China at a Glance</a>
       <a href="#getting-there"><span class="n">02</span> Getting There</a>
@@ -250,6 +268,27 @@
       <a href="#selling-tips"><span class="n">13</span> Selling Tips for Consultants</a>
       <a href="#fun-facts"><span class="n">14</span> Did You Know?</a>
     </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="videos" id="videos">
+    <h3>&#127916; Watch the China Training</h3>
+    <div class="sub">The China destination training (25 and 27 November 2026), in 12 short clips that follow this guide. Each video opens in SharePoint, so sign in with your Thompsons account if asked.</div>
+    <ul class="vlist">
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F1%2E%20China%5F1%5FKnow%5Fbefore%5Fyou%5Fgo%2Emp4" target="_blank" rel="noopener"><span class="vn">1</span><span><b>Know before you go</b><span class="len">2 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F2%2E%20China%5F2%5FFacts%5Fabout%5FChina%2Emp4" target="_blank" rel="noopener"><span class="vn">2</span><span><b>Facts about China</b><span class="len">3 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F3%2E%20China%5F3%5FWhen%5Fto%5Fgo%2Emp4" target="_blank" rel="noopener"><span class="vn">3</span><span><b>When to go</b><span class="len">4 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F4%2E%20China%5F4%5FGetting%5Fthere%5Fand%5Faround%2Emp4" target="_blank" rel="noopener"><span class="vn">4</span><span><b>Getting there and around</b><span class="len">3 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F5%2E%20China%5F5%5FGuides%5Ffood%5Fand%5Fetiquette%2Emp4" target="_blank" rel="noopener"><span class="vn">5</span><span><b>Guides, food and etiquette</b><span class="len">4 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F6%2E%20China%5F6%5FMoney%5Ftipping%5Fand%5Ftemples%2Emp4" target="_blank" rel="noopener"><span class="vn">6</span><span><b>Money, tipping and temples</b><span class="len">3 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F7%2E%20China%5F7%5FFood%5Fto%5Ftry%2Emp4" target="_blank" rel="noopener"><span class="vn">7</span><span><b>Food to try</b><span class="len">4 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F8%2E%20China%5F8%5FBeijing%5Fand%5Fthe%5FGreat%5FWall%2Emp4" target="_blank" rel="noopener"><span class="vn">8</span><span><b>Beijing and the Great Wall</b><span class="len">4 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F9%2E%20China%5F9%5FXian%5Fand%5Fthe%5FTerracotta%5FWarriors%2Emp4" target="_blank" rel="noopener"><span class="vn">9</span><span><b>Xi'an and the Terracotta Warriors</b><span class="len">5 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2FChina%5F10%5FShanghai%2Emp4" target="_blank" rel="noopener"><span class="vn">10</span><span><b>Shanghai</b><span class="len">8 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2FChina%5F11%5FChengdu%2Emp4" target="_blank" rel="noopener"><span class="vn">11</span><span><b>Chengdu</b><span class="len">3 min</span></span></a></li>
+      <li><a href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2FChina%5F12%5FItineraries%2Emp4" target="_blank" rel="noopener"><span class="vn">12</span><span><b>Itineraries</b><span class="len">3 min</span></span></a></li>
+    </ul>
   </div>
 </div>
 
@@ -356,6 +395,7 @@
 
   <section class="block" id="getting-there">
     <h2 class="section-title"><span class="num">2</span>Getting There</h2>
+    <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F4%2E%20China%5F4%5FGetting%5Fthere%5Fand%5Faround%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">3 min</span></a></div>
     <ul>
       <li><strong>Main gateways:</strong> Beijing has two international airports, Capital (PEK) and Daxing (PKX). Shanghai is served by Pudong (PVG) and, mainly for domestic flights and the high-speed rail link, Hongqiao (SHA). Always check which Beijing airport a fare uses, as they are far apart.</li>
       <li><strong>Air China (Johannesburg to Beijing):</strong> the only one-airline service, flying via Shenzhen on the same aircraft, roughly 18 to 19 hours in total. From late October 2026 Air China increased this route from three to five flights a week, so check the operating days at the time of booking. It isn't always the cheapest option, so compare it with the one-stop routings below.</li>
@@ -369,6 +409,7 @@
 
   <section class="block" id="visa">
     <h2 class="section-title"><span class="num">3</span>Visa &amp; Entry Requirements</h2>
+    <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F1%2E%20China%5F1%5FKnow%5Fbefore%5Fyou%5Fgo%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">2 min</span></a></div>
     <ul>
       <li><strong>Visa required:</strong> South African passport holders need a visa to enter mainland China. China's 30-day visa-free list covers nearly 50 countries (renewed on 1 December 2026 to run until the end of 2028) and still includes no African countries. South Africans are also not eligible for China's 240-hour visa-free transit. Clients should assume a tourist (L) visa is needed, even for stopovers that involve leaving the airport.</li>
       <li><strong>How to apply:</strong> applications are made through the Chinese Visa Application Service Centre (CVASC) in South Africa. Standard processing is about 4 working days, but advise clients to apply well ahead (3 to 4 weeks before travel is sensible) and to confirm the current centre, appointment and document requirements at visaforchina.cn or with the Chinese Embassy.</li>
@@ -384,6 +425,7 @@
 
   <section class="block" id="when-to-travel">
     <h2 class="section-title"><span class="num">4</span>When to Travel</h2>
+    <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F3%2E%20China%5F3%5FWhen%5Fto%5Fgo%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">4 min</span></a></div>
     <div class="month-strip">
       <div class="m watch"><b>Jan</b><span>New Year</span></div>
       <div class="m watch"><b>Feb</b><span>New Year</span></div>
@@ -468,6 +510,7 @@
     <details class="place" open>
       <summary>Beijing</summary>
       <div class="place-body">
+        <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F8%2E%20China%5F8%5FBeijing%5Fand%5Fthe%5FGreat%5FWall%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">4 min</span></a></div>
         <div class="two-col">
           <div>
             <h4 class="card-title">Must-see attractions</h4>
@@ -502,6 +545,7 @@
     <details class="place">
       <summary>Xi'an</summary>
       <div class="place-body">
+        <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F9%2E%20China%5F9%5FXian%5Fand%5Fthe%5FTerracotta%5FWarriors%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">5 min</span></a></div>
         <h4 class="card-title">Must-do activities</h4>
         <ul>
           <li>Visit the Museum of the Terracotta Warriors</li>
@@ -527,6 +571,7 @@
     <details class="place">
       <summary>Chengdu</summary>
       <div class="place-body">
+        <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2FChina%5F11%5FChengdu%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">3 min</span></a></div>
         <ul>
           <li><strong>Why visit:</strong> capital of Sichuan province, home of the Chengdu Giant Panda Breeding Centre and Asia's first UNESCO City of Gastronomy, famous for spicy hot pot, mapo tofu and dan dan noodles.</li>
           <li><strong>Also in the itineraries:</strong> Leshan Buddha or Dujiangyan, Wuhou Temple, Kuanzhai Alley and Jinli Street, and a People's Park tea house.</li>
@@ -540,6 +585,7 @@
     <details class="place">
       <summary>Shanghai</summary>
       <div class="place-body">
+        <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2FChina%5F10%5FShanghai%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">8 min</span></a></div>
         <div class="two-col">
           <div>
             <h4 class="card-title">Must-see attractions</h4>
@@ -606,6 +652,7 @@
 
   <section class="block" id="key-things">
     <h2 class="section-title"><span class="num">9</span>Key Things to Know</h2>
+    <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F5%2E%20China%5F5%5FGuides%5Ffood%5Fand%5Fetiquette%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Guides, food and etiquette <span class="len">4 min</span></a><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F6%2E%20China%5F6%5FMoney%5Ftipping%5Fand%5Ftemples%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Money, tipping and temples <span class="len">3 min</span></a></div>
     <ul>
       <li><strong>A guide is essential:</strong> very few signs are in English and very little English is spoken outside the main tourist hubs. Google Translate becomes a client's best friend, but a guide enhances the experience and takes the worry out of getting around.</li>
       <li><strong>Ditch the credit card:</strong> international cards are not always accepted. The most efficient way to pay is via Alipay or WeChat Pay, which visitors can link to a Visa or Mastercard after passport verification. Transaction limits and fees may apply, so carry some cash too. ATMs at international banks such as HSBC accept foreign cards. Markets offer plenty of bargaining, and day-to-day costs are good value.</li>
@@ -627,6 +674,7 @@
 
   <section class="block" id="cuisine">
     <h2 class="section-title"><span class="num">10</span>Must-Try Cuisine</h2>
+    <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F7%2E%20China%5F7%5FFood%5Fto%5Ftry%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">4 min</span></a></div>
       <h4 class="card-title">Peking Duck</h4>
     <p>Crispy-skinned delicacy served in thin pancakes with spring onion, cucumber and hoisin or plum sauce. Don't be shocked if the duck is carved at the table with its head still attached.</p>
       <h4 class="card-title">Xiaolongbao</h4>
@@ -668,6 +716,7 @@
 
   <section class="block" id="itineraries">
     <h2 class="section-title"><span class="num">12</span>Suggested Itineraries</h2>
+    <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2FChina%5F12%5FItineraries%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">3 min</span></a></div>
     <p style="font-style:italic;color:var(--slate);font-size:13px;">Day 1 is arrival in Beijing. Transfer times are approximate, so check current train and flight schedules.</p>
 
     <details class="place" open>
@@ -759,6 +808,7 @@
 
   <section class="block" id="fun-facts">
     <h2 class="section-title"><span class="num">14</span>Did You Know?</h2>
+    <div class="watch-row"><a class="watch" href="https://vb001437.sharepoint.com/sites/ThompsonsForTravelFreshChat/_layouts/15/stream.aspx?id=%2Fsites%2FThompsonsForTravelFreshChat%2FTraining%20Library%2FChina%2F2%2E%20China%5F2%5FFacts%5Fabout%5FChina%2Emp4" target="_blank" rel="noopener"><span class="play">&#9654;</span>Watch the training <span class="len">3 min</span></a></div>
     <ul>
       <li>The whole country runs on one time zone (Beijing time).</li>
       <li>China is the 2nd most populous nation in the world, with 1.4 billion people.</li>
